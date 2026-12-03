@@ -50,22 +50,37 @@ Programming Languages
 
 ✦ Selected Projects
 
-01 / Findmate AI
+<p align="center">
+  <a href="https://github.com/kani07-sd/FINDMATE_AI">
+    <img src="https://img.shields.io/badge/01-FINDMATE_AI-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>Findmate AI — AI-Powered Lost & Found
 
-An AI-powered lost-and-found solution for college students using image and text similarity to help identify lost belongings.
+An intelligent lost-and-found solution for college students using image and text similarity to help identify lost belongings.
 
-Focus: Python · Artificial Intelligence · Image & Text Similarity
+"Python" "AI" "Image Similarity" "Text Similarity"
 
-02 / Uzhavan AI
+<p align="center">
+  <a href="https://github.com/kani07-sd/FINDMATE_AI">Explore Repository ↗</a>
+</p>---
 
-FarmGPT and Smart Zonal Irrigation System combining an AI-powered farming assistant with IoT-based irrigation automation.
-
-Focus: Python · Flask · Ollama · ESP32 · IoT
-
-03 / NEXOVA
+<p align="center">
+  <a href="https://github.com/kani07-sd/NEXOVA">
+    <img src="https://img.shields.io/badge/02-NEXOVA-A78BFA?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>NEXOVA — From Student to Skilled Professional
 
 A student career guidance platform designed to help engineering students navigate their journey from classroom learning to professional careers.
 
+"Python" "Flask" "SQLite" "HTML" "CSS" "JavaScript"
+
+<p align="center">
+  <a href="https://github.com/kani07-sd/NEXOVA">Explore Repository ↗</a>
+</p>---
+
+<p align="center">
+  <sub>03 / Uzhavan AI — Coming soon to GitHub 🌱</sub>
+</p>
 Focus: Python · Flask · SQLite · HTML · CSS · JavaScript
 
 ---
