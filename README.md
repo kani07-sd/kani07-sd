@@ -154,6 +154,16 @@ A career guidance platform designed to support engineering students throughout t
 
 [![Explore NEXOVA](https://img.shields.io/badge/Explore_Project-7C3AED?style=for-the-badge&logo=github)](https://github.com/kani07-sd/NEXOVA)
 
+⚡ EcoPulse-AI — Intelligent Energy Monitoring
+
+An AI-powered energy monitoring prototype that uses simulated IoT data to analyse electricity consumption, detect unusual usage patterns, estimate energy costs, and forecast consumption trends.
+
+Tech Stack: Python · Flask · Scikit-learn · Pandas · NumPy · Chart.js
+
+Project Status: Software Prototype | Simulation Mode
+
+"🔗 View Repository" (https://github.com/kani07-sd/EcoPulse-AI)
+
 ---
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:11101C,35:4C1D95,65:7C3AED,100:11101C&height=5&section=header" width="100%" alt="Purple gradient glow"/>
@@ -171,12 +181,6 @@ My learning journey is focused on developing strong foundations in AI engineerin
 | Data Structures & Algorithms | Problem solving |
 | Generative AI | LLMs and RAG fundamentals |
 | AI Research | Experimentation and research exploration |
-
-### Research-Oriented Exploration
-
-**CXR-Trust AI**
-
-Exploring an educational and research-oriented prototype for chest X-ray and radiology-report understanding, focusing on explainability and uncertainty.
 
 ---
 <div align="center">
