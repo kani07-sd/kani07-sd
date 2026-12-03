@@ -104,7 +104,7 @@ I enjoy learning new concepts, experimenting with ideas and transforming them in
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:11101C,35:4C1D95,65:7C3AED,100:11101C&height=5&section=header" width="100%" alt="Purple gradient glow"/>
 </div>
 
-## 03. Selected Engineering Projects
+## 03. My Projects
 
 *Ideas become experiments. Experiments become projects.*
 
@@ -154,16 +154,27 @@ A career guidance platform designed to support engineering students throughout t
 
 [![Explore NEXOVA](https://img.shields.io/badge/Explore_Project-7C3AED?style=for-the-badge&logo=github)](https://github.com/kani07-sd/NEXOVA)
 
-⚡ EcoPulse-AI — Intelligent Energy Monitoring
+---
 
-An AI-powered energy monitoring prototype that uses simulated IoT data to analyse electricity consumption, detect unusual usage patterns, estimate energy costs, and forecast consumption trends.
+### ⚡ EcoPulse-AI
 
-Tech Stack: Python · Flask · Scikit-learn · Pandas · NumPy · Chart.js
+**Intelligent Energy Monitoring & AI-Powered Consumption Analytics**
 
-Project Status: Software Prototype | Simulation Mode
+An AI-powered energy monitoring prototype designed to analyse electricity consumption using simulated IoT data and machine learning techniques.
 
-"🔗 View Repository" (https://github.com/kani07-sd/EcoPulse-AI)
+- Smart energy consumption monitoring
+- AI-based anomaly detection
+- Energy usage trend prediction
+- Electricity cost estimation
+- Interactive analytics dashboard
 
+**Technology:** Python · Flask · Scikit-learn · Pandas · NumPy · Chart.js
+
+<a href="https://github.com/kani07-sd/EcoPulse-AI">
+  <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6C63FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<sub>Project Status: Software Prototype | Simulation Mode</sub>
 ---
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:11101C,35:4C1D95,65:7C3AED,100:11101C&height=5&section=header" width="100%" alt="Purple gradient glow"/>
