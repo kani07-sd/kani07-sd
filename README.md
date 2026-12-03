@@ -85,14 +85,15 @@ Focus: Python · Flask · SQLite · HTML · CSS · JavaScript
 
 ---
 
-✦ GitHub Analytics
+## ✦ GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kani07-sd&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=9CA3AF" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kani07-sd&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=9CA3AF" alt="Top languages" />
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=kani07-sd&hide_border=true&background=00000000&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub contribution streak" />
-</p>---
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=kani07-sd&bg_color=0d1117&color=A78BFA&line=A78BFA&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
+</p>
 
 ✦ Beyond the Code
 
