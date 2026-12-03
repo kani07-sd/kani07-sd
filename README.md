@@ -26,6 +26,9 @@
 </div>
 
 ---
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:11101C,35:4C1D95,65:7C3AED,100:11101C&height=5&section=header" width="100%" alt="Purple gradient glow"/>
+</div>
 
 ## 01. About Me
 
